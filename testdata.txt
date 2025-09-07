@@ -1,0 +1,85 @@
+
+  //8 3.7448063989133824
+  {
+    "fixedAcidity": 9.4,
+    "volatileAcidity": 0.3,
+    "citricAcid": 0.56,
+    "residualSugar": 2.8,
+    "chlorides": 0.08,
+    "freeSulfurDioxide": 6.0,
+    "totalSulfurDioxide": 17.0,
+    "density": 0.9964,
+    "pH": 3.15,
+    "sulphates": 0.92,
+    "alcohol": 11.7
+  }
+  //7 1.3872081494371797
+{
+    "fixedAcidity": 12.0,
+    "volatileAcidity": 0.28,
+    "citricAcid": 0.49,
+    "residualSugar": 1.9,
+    "chlorides": 0.074,
+    "freeSulfurDioxide": 10.0,
+    "totalSulfurDioxide": 21.0,
+    "density": 0.9976,
+    "pH": 2.98,
+    "sulphates": 0.66,
+    "alcohol": 9.9
+  }
+  //6 0.12202422044195331
+  {
+    "fixedAcidity": 10.6,
+    "volatileAcidity": 0.31,
+    "citricAcid": 0.49,
+    "residualSugar": 2.2,
+    "chlorides": 0.063,
+    "freeSulfurDioxide": 18.0,
+    "totalSulfurDioxide": 40.0,
+    "density": 0.9976,
+    "pH": 3.14,
+    "sulphates": 0.51,
+    "alcohol": 9.8
+  }
+  //5 -0.39757056261242785
+  {
+    "fixedAcidity": 10.6,
+    "volatileAcidity": 0.36,
+    "citricAcid": 0.6,
+    "residualSugar": 2.2,
+    "chlorides": 0.152,
+    "freeSulfurDioxide": 7.0,
+    "totalSulfurDioxide": 18.0,
+    "density": 0.9986,
+    "pH": 3.04,
+    "sulphates": 1.06,
+    "alcohol": 9.4
+  }
+  //4 -0.6159249978867006
+  {
+    "fixedAcidity": 9.9,
+    "volatileAcidity": 0.5,
+    "citricAcid": 0.24,
+    "residualSugar": 2.3,
+    "chlorides": 0.103,
+    "freeSulfurDioxide": 6.0,
+    "totalSulfurDioxide": 14.0,
+    "density": 0.9978,
+    "pH": 3.34,
+    "sulphates": 0.52,
+    "alcohol": 10.0
+  }
+  //3 -1.2565588419568945
+    {
+      "fixedAcidity": 11.6,
+      "volatileAcidity": 0.58,
+      "citricAcid": 0.66,
+      "residualSugar": 2.2,
+      "chlorides": 0.074,
+      "freeSulfurDioxide": 10.0,
+      "totalSulfurDioxide": 47.0,
+      "density": 1.0008,
+      "pH": 3.25,
+      "sulphates": 0.57,
+      "alcohol": 9.0
+    }

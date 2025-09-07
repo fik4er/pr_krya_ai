@@ -1,0 +1,19 @@
+version: '3.8'
+
+services:
+  # Сервис для приложения springAI
+  spring-ai:
+    build:
+      context: . # Указываем путь к Dockerfile
+    container_name: spring-ai-service
+    ports:
+      - "8081:8081" # Пробрасываем порт на хост-машину
+    networks:
+      - my-app-network
+# Определяем сети и тома
+networks:
+  my-app-network:
+    driver: bridge
+
+volumes:
+  db-data:
